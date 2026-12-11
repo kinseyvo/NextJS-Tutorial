@@ -1,10 +1,11 @@
-"overrides": {
-  "tar": "8.0.0"
-}
-
 {
   "name": "promptopia",
   "version": "0.1.0",
+
+  "overrides": {
+    "tar": "8.0.0"
+  },
+
   "private": true,
   "scripts": {
     "dev": "next dev",
